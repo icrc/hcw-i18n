@@ -1,6 +1,6 @@
 {
     "acknowledgeInvite": {
-        "subTitle": "Tack för att du tackar ja till denna inbjudan! Du kan nu testa din webbläsares kompatibilitet.\n",
+        "subTitle": "Tack för att du tackar ja till denna inbjudan! Du kan nu testa din webbläsares kompatibilitet.",
         "successMessage": "Fungerar!",
         "testButton": "Testsamtal"
     },

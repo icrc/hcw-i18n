@@ -672,7 +672,8 @@
         "fr": "Français",
         "uk": "Українська",
         "es": "Español",
-        "ru": "Русский"
+        "ru": "Русский",
+        "sv": "Шведский"
     },
     "pdf": {
         "consultationReport": "Отчёт о консультации",
@@ -680,23 +681,23 @@
         "firstname": "Имя",
         "lastname": "Фамилия",
         "gender": "Пол",
-        "requesterInformation": "Информация о запрашивающем",
-        "doctorInformation": "Информация о враче",
-        "expertInformation": "Информация об эксперте",
+        "requesterInformation": "Информация о заявителе",
+        "doctorInformation": "Информация об абоненте",
+        "expertInformation": "Информация о специалисте",
         "consultationInformation": "Информация о консультации",
         "startDateTime": "Дата/время начала",
-        "endDateTime": "Дата/время окончания",
-        "duration": "Длительность",
+        "endDateTime": "Дата/время завершения",
+        "duration": "Продолжительность",
         "queue": "Очередь",
         "closedBy": "Закрыто",
         "chatHistory": "История чата",
-        "attachedFile": "[Прикреплённый файл]",
+        "attachedFile": "[Прикрепленный файл]",
         "audioCall": "Аудиозвонок",
         "videoCall": "Видеозвонок",
-        "accepted": "принят",
-        "missed": "пропущен",
+        "accepted": "Принято",
+        "missed": "пропущено",
         "call": "звонок",
-        "finished": "завершён",
+        "finished": "Завершено",
         "fileName": "consultation-report",
         "metadata": {
             "age": "Возраст",
@@ -714,12 +715,12 @@
     },
     "roles": {
         "admin": "Администратор",
-        "doctor": "Врач",
+        "doctor": "Специалист",
         "patient": "Пациент",
-        "nurse": "Запрашивающий",
-        "requester": "Запрашивающий",
-        "scheduler": "Планировщик",
-        "expert": "Эксперт",
+        "nurse": "Заявитель",
+        "requester": "Заявитель",
+        "scheduler": "Специалист",
+        "expert": "Коллега",
         "guest": "Гость"
     },
     "notFound": {
@@ -739,7 +740,8 @@
     "metadata": {
         "Age": "Возраст",
         "Country": "Страна",
-        "Facility": "Учреждение"
+        "Facility": "Организация",
+        "FileID": "Номер дела"
     },
     "webviewWarning": {
         "title": "Браузер не поддерживается",
@@ -750,7 +752,7 @@
         "urlCopied": "URL скопирован! Откройте Safari или Chrome и вставьте ссылку."
     },
     "videoRoom": {
-        "cameraError": "Произошла ошибка при доступе к вашей камере.",
-        "microphoneError": "Произошла ошибка при доступе к вашему микрофону."
+        "cameraError": "При попытке подключиться к Вашей камере произошла ошибка.",
+        "microphoneError": "При попытке подключиться к Вашему микрофону произошла ошибка."
     }
 }
